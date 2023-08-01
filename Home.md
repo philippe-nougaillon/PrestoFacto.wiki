@@ -2,8 +2,8 @@
 
 ## Les dernières nouvelles et nouveautés de PrestoFacto
 
-il y a 3 minutes
 v7.2
+
 Contient : 1/La gestion des prestations facturées au temps passé, 2/Les messages entre les parents et le gestionnaire de facturation.
 
 il y a 15 jours
